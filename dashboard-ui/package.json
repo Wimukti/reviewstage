@@ -35,16 +35,16 @@
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "^1.5.6",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.1.0",
     "esbuild": "0.28.2",
     "qrcode": "^1.5.4",
-    "sharp": "0.35.5",
-    "tsx": "^4.23.15",
+    "sharp": "0.35.6",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
